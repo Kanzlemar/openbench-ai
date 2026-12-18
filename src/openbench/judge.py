@@ -70,6 +70,13 @@ CRITERIA_PRESETS: dict[str, str] = {
         "derivation must follow from stated assumptions without hand-waving, hidden lemmas, or skipped "
         "edge cases. Prefer a complete, valid derivation over a plausible-sounding sketch."
     ),
+    "clarity": (
+        "Judge which response is easier to follow for a reader on the first pass: terms are defined "
+        "before they are used, steps follow in a sensible order, and there is no unexplained jargon. "
+        "Clarity is not length: a short answer that leaves out a needed step is less clear, and padding "
+        "counts against a response. A clear but wrong answer should not win on clarity alone; correctness "
+        "still matters when the two responses differ on it."
+    ),
 }
 
 PAIRWISE_TEMPLATE = """You are an impartial judge comparing two AI responses to the same question.
